@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI10인 실행기</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="topbar">
+        <div>
+          <h1>AI10인 실행기</h1>
+          <p>작업 상태 확인 + 명령 등록 + 첨부 파일 전송</p>
+        </div>
+        <div class="status-pill" id="liveBadge">
+          <span class="dot"></span>
+          상태 연결 중
+        </div>
+      </header>
+
+      <section class="office">
+        <div class="desk-card" id="agent-research">
+          <div class="mini-figure">👩‍💻</div>
+          <h3>리서치 팀원</h3>
+          <p class="status">대기</p>
+          <small class="queue">대기열 0</small>
+        </div>
+        <div class="desk-card" id="agent-writer">
+          <div class="mini-figure">🧑‍💼</div>
+          <h3>작성 팀원</h3>
+          <p class="status">대기</p>
+          <small class="queue">대기열 0</small>
+        </div>
+        <div class="desk-card" id="agent-review">
+          <div class="mini-figure">🕵️</div>
+          <h3>검토 팀원</h3>
+          <p class="status">대기</p>
+          <small class="queue">대기열 0</small>
+        </div>
+      </section>
+
+      <section class="command-box">
+        <div class="section-title-row">
+          <h2>명령 등록</h2>
+          <small>한 번에 1개 작업 요청</small>
+        </div>
+
+        <label for="commandInput">명령어 입력</label>
+        <textarea id="commandInput" placeholder="예: 웹사이트형 계산기 만들어줘&#10;@C:\Users\koo\Desktop\ai 프로젝트\2.작업중\계산기 사이트 프로젝트_20260419 - 복사본\my-tool-site"></textarea>
+
+        <div id="dropZone">
+          <strong>파일 드래그 첨부</strong>
+          <span>파일/폴더 드롭 가능, 또는 명령창에 @경로 한 줄 입력</span>
+        </div>
+        <div class="pickers">
+          <button id="pickFilesBtn" type="button">파일 선택</button>
+          <button id="pickFolderBtn" type="button">폴더 선택</button>
+          <input id="filePicker" type="file" multiple hidden />
+          <input id="folderPicker" type="file" webkitdirectory directory multiple hidden />
+        </div>
+
+        <ul id="fileList"></ul>
+        <div class="actions">
+          <button id="runBtn">명령 실행</button>
+        </div>
+        <p id="resultMsg" role="status"></p>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>

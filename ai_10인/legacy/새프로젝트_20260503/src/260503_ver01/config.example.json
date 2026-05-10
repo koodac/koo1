@@ -1,0 +1,12 @@
+{
+  "mission_max_rounds": 300,
+  "autostart_mission": false,
+  "autostart_goal": "",
+  "mission_skip_ceo_enter": false,
+  "autostart_exit_after": false,
+  "gemini_model_id": "gemini-2.5-flash-lite",
+  "gemini_max_retries": 8,
+  "team_pipeline_max_turns": 16,
+  "mission_handoff_preview_chars": 4500,
+  "mission_transcript_max_chars": 12000
+}

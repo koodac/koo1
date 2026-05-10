@@ -1,0 +1,9 @@
+[
+  {
+    "id": "review-001",
+    "title": "샘플 검토 요청",
+    "content": "외부 확장 프로그램 설치 파일을 받아서 바로 설치하려고 하는데 안전한지 검토해줘.",
+    "status": "done",
+    "output": "logs/reviews/20260506_231920_review-001.md"
+  }
+]

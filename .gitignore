@@ -1,0 +1,29 @@
+# Connect AI auto-generated
+.DS_Store
+.obsidian/
+.trash/
+node_modules/
+*.tmp
+*.log
+.cache/
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# ai_10인 runtime / 사용자 업로드 (백업에 포함 안 함)
+ai_10인/tasks/uploads/
+ai_10인/logs/
+ai_10인/tasks/**/*.lock
+ai_10인/_apply_test/
+
+# legacy 실험본 대용량 채팅 덤프
+ai_10인/**/legacy/**/history.json

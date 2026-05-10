@@ -1,0 +1,15 @@
+{
+  "ollama_base_url": "http://127.0.0.1:11434",
+  "research_model": "qwen2.5:3b",
+  "writer_model": "qwen2.5:7b",
+  "review_model": "qwen2.5:7b",
+  "request_timeout_sec": 180,
+  "max_retries": 3,
+  "retry_backoff_sec": 2,
+  "inbox_path": "tasks/inbox.json",
+  "review_inbox_path": "tasks/review_inbox.json",
+  "output_dir": "logs/outputs",
+  "review_output_dir": "logs/reviews",
+  "log_path": "logs/runtime.log",
+  "poll_interval_sec": 15
+}

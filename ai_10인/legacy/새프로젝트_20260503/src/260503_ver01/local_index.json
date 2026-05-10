@@ -1,0 +1,44 @@
+{
+  "updated_at": "2026-05-03T07:32:57.391092+00:00",
+  "version": 1,
+  "description": "로컬 Knowledge 요약 — 상세 청크는 database.db",
+  "sources": [
+    {
+      "id": 13,
+      "root": "C:\\Users\\koo\\Desktop\\새프로젝트\\260503_ver01",
+      "last_indexed_at": "2026-05-03T07:32:57.313812+00:00",
+      "indexed_file_count": 28,
+      "chunk_count": 68,
+      "files": [
+        "README_ARCHIVE.txt",
+        "agent_engine.py",
+        "agents.py",
+        "backend.py",
+        "bootstrap_db.py",
+        "cli.py",
+        "config.example.json",
+        "config.py",
+        "genai_retry.py",
+        "gui_attachments.py",
+        "handoff.py",
+        "knowledge/packs/README.md",
+        "knowledge/team_local_context.md",
+        "knowledge_store.py",
+        "knowledge_watcher.py",
+        "local_index.json",
+        "main.py",
+        "main_gui.py",
+        "memory.py",
+        "mission.py",
+        "requirements.txt",
+        "tool_dispatch.py",
+        "tools.py",
+        "workspace.py",
+        "workspace/cli_design.md",
+        "workspace/cli_tool.py",
+        "workspace/team_handoff.md",
+        "실행.bat"
+      ]
+    }
+  ]
+}
